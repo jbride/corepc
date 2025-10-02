@@ -224,6 +224,7 @@ impl PsbtInput {
         let tap_key_origins = BTreeMap::default();
         let tap_internal_key = None;
         let tap_merkle_root = None;
+        let tsh_scripts = BTreeMap::default();
 
         Ok(psbt::Input {
             non_witness_utxo,
@@ -245,6 +246,7 @@ impl PsbtInput {
             tap_key_origins,
             tap_internal_key,
             tap_merkle_root,
+            tsh_scripts,
             proprietary,
             unknown,
         })

@@ -256,6 +256,7 @@ impl PsbtInput {
             .map(|root| root.parse::<TapNodeHash>())
             .transpose()
             .map_err(E::TaprootMerkleRoot)?;
+        let tsh_scripts = BTreeMap::default();
 
         let proprietary = match self.proprietary {
             Some(props) => {
@@ -294,6 +295,7 @@ impl PsbtInput {
             tap_key_origins,
             tap_internal_key,
             tap_merkle_root,
+            tsh_scripts,
             proprietary,
             unknown,
         })
